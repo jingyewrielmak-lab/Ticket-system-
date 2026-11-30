@@ -623,4 +623,4 @@ async def on_ready():
     print(f"Logged in as {bot.user}")
     print("Ticket System is online.")
 
-bot.run(DISCORD_TOKEN)
+bot.run(TOKEN)
