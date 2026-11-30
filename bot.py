@@ -998,4 +998,4 @@ async def on_ready():
     print("Ticket System is online.")
 
 
-bot.run(TOKEN)
+bot.run(DISCORD_TOKEN)
